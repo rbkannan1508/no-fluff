@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "No-Fluff Recipe Filter",
+  "version": "1.0",
+  "description": "Removes the life story and shows just the recipe.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://localhost:3000/*"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
